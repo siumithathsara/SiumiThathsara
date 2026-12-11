@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=300060&height=220&section=header&text=Hi%20there,%20I'm%20Siyumi%20Thathsara!%20👋&fontSize=42&fontColor=ffffff&fontAlignY=45" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=300060&height=220&section=header&text=Hi%20there,%20I'm%20Imakshi%20siumi!%20👋&fontSize=42&fontColor=ffffff&fontAlignY=45" width="100%" />
 </p>
 
 <h2 align="center">✨ Software Engineering Student & Full-Stack Developer ✨</h2>
